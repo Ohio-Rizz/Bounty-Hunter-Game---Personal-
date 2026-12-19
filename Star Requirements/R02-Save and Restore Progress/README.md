@@ -24,14 +24,10 @@ The pause menu calls SaveGame at [PauseMenu L312](https://github.com/Ohio-Rizz/B
 
 [SaveSystem L56](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/GameMenu/SaveSystem.cs#L56) rejects a missing record or nonpositive version. [SaveSystem L265](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/GameMenu/SaveSystem.cs#L265) restores progression, districts, contacts and story. [GameRuntime L174](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/GameMenu/GameRuntime.cs#L174) waits a frame before restoring position, session and vehicles.
 
-## Verification
+## Code evidence
 
-[Executed checks](../R10-Automated%20Regression%20Tests/Tests/Restart.cs) · [Run log](../R10-Automated%20Regression%20Tests/Tests/normal.txt)
+**Fresh-process restore, overwrite and invalid-file checks passed with adapters.**
 
-The harness writes isolated JSON files and starts a new process. It exercises the game’s story methods and settings fields independently of Unity’s file handling.
+The test writes a spared ending at stage 9, reloads it in another process, overwrites the save and rejects malformed JSON and version zero. It uses recovered Write and Peek with a temporary path and System.Text.Json. The separate [assembly test](../R10-Automated%20Regression%20Tests/Tests/Restart.cs) calls StoryState directly.
 
-**Story data restored in a fresh test process. Windows save and invalid-file checks pending.**
-
-[R10 results](../R10-Automated%20Regression%20Tests/Tests/normal.txt) cover story snapshots. On a disposable profile, save at a landmark, close and reopen, then compare location, mission and inventory. With the game closed, back up savegame.json and test a copy containing `{"version":0}`. Continue should be unavailable. Restore the backup before playing.
-
-[Return to the evidence map](../DIRECTORY.md)
+[Executable checks](../R10-Automated%20Regression%20Tests/Tests/Cases.cs) · [Results](../R10-Automated%20Regression%20Tests/Tests/normal.txt) · [Test boundaries](../R10-Automated%20Regression%20Tests/Tests/../README.md#test-boundaries) · [Evidence map](../DIRECTORY.md)

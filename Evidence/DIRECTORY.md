@@ -1,6 +1,6 @@
 # Gameplay evidence
 
-Each ID opens a diagram, linked code walkthrough and Windows check. IDs follow the reference repository where applicable. They are organizational labels, pending any course-specific rubric.
+Each ID opens a diagram, linked code walkthrough and code evidence. IDs follow the reference repository where applicable. They are organizational labels, pending any course-specific rubric.
 
 | ID | Player action | Expected result |
 |---|---|---|

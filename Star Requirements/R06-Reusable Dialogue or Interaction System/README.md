@@ -25,10 +25,10 @@ flowchart TD
 
 [Two sample content rows](../R10-Automated%20Regression%20Tests/Tests/options.json) demonstrate an extension in the test harness. Add a label and reply pair, then rerun R10. The game constructs options in C# and does not load this sample JSON.
 
-## Verification
+## Code evidence
 
-**Two option callbacks passed. Live NPC interactions pending.**
+**Option callbacks, denial and close guards passed.**
 
-Request a second immediate heal and check the denial message. Compare police options before and after booking a target. [The callback test](../R10-Automated%20Regression%20Tests/Tests/Program.cs#L42) exercises the real option class outside the scene.
+A disabled option returns its reason without firing. An enabled one fires once and a closing panel ignores input. The [clinic test](../R10-Automated%20Regression%20Tests/Tests/Scenarios.cs) supplies a simulated clock. The [option rows](../R10-Automated%20Regression%20Tests/Tests/options.json) demonstrate reusable test content outside the production game.
 
-[Return to the evidence map](../DIRECTORY.md)
+[Executable checks](../R10-Automated%20Regression%20Tests/Tests/Cases.cs) · [Results](../R10-Automated%20Regression%20Tests/Tests/normal.txt) · [Test boundaries](../R10-Automated%20Regression%20Tests/Tests/../README.md#test-boundaries) · [Evidence map](../DIRECTORY.md)

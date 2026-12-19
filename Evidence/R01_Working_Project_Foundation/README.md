@@ -20,8 +20,4 @@ flowchart TD
 3. [GameFlow · L97](../../Source/GameMenu/GameFlow.cs#L97) — NewGame clears prior progress, sets the launch mode, resets the timer and loads the game scene.
 4. [GameFlow · L106](../../Source/GameMenu/GameFlow.cs#L106) — Continue uses the saved scene when available and falls back to the configured game scene if that scene cannot load.
 
-## Reproduce on Windows
-
-Use a fresh profile. Continue should be disabled. Choose New Game and select a hunter. After saving, return to the menu and compare the selected option. **Starting a new run erases existing progress.**
-
-*The links show recovered code from the packaged build. This is a manual check with expected results. No gameplay capture or completed playtest is claimed.*
+[Code coverage by requirement](../../Star%20Requirements/DIRECTORY.md) · [Executed checks](../../Star%20Requirements/R10-Automated%20Regression%20Tests/Tests/normal.txt)

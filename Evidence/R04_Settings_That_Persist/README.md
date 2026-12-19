@@ -21,8 +21,4 @@ flowchart TD
 4. [GameSettings · L246](../../Source/GameMenu/GameSettings.cs#L246) — Load reads JSON, creates defaults if no valid settings are available and sanitizes values.
 5. [GameSettings · L436](../../Source/GameMenu/GameSettings.cs#L436) — ApplyAudio maps preferences to audio output.
 
-## Reproduce on Windows
-
-Change master volume to a distinctive value. Close Options, quit normally, relaunch and compare the slider. Restore the original value afterward.
-
-*The links show recovered code from the packaged build. This is a manual check with expected results. No gameplay capture or completed playtest is claimed.*
+[Code coverage by requirement](../../Star%20Requirements/DIRECTORY.md) · [Executed checks](../../Star%20Requirements/R10-Automated%20Regression%20Tests/Tests/normal.txt)

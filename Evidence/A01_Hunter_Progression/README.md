@@ -22,8 +22,4 @@ flowchart TD
 3. [PlayerProgress · L197](../../Source/Progression/PlayerProgress.cs#L197) — CheckUpgrade checks the rank cap, required level and available points in order.
 4. [PlayerProgress · L219](../../Source/Progression/PlayerProgress.cs#L219) — Upgrade deducts the next rank cost, increments the rank and signals a change only after validation.
 
-## Reproduce on Windows
-
-Below level 50, cross one XP threshold. Compare points before and after. Buy an eligible rank and check the displayed cost against the deduction. Try a locked rank and verify that the balance stays unchanged.
-
-*The links show recovered code from the packaged build. This is a manual check with expected results. No gameplay capture or completed playtest is claimed.*
+[Code coverage by requirement](../../Star%20Requirements/DIRECTORY.md) · [Executed checks](../../Star%20Requirements/R10-Automated%20Regression%20Tests/Tests/normal.txt)

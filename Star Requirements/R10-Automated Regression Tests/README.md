@@ -35,9 +35,15 @@ flowchart TD
 
 The injected fault simulates a lost field in memory. It does not modify a player save or establish a defect in the released game.
 
+## Test boundaries
+
+The first 25 checks use the compiled assembly, managed fixtures and a test serializer. The final 20 exercise selected recovered C# branches with test adapters. [Cases.cs](Tests/Cases.cs) covers ending selection, dialogue guards, disk writes, invalid saves and settings. [Scenarios.cs](Tests/Scenarios.cs) tests the clinic clock and warrant states.
+
+[extract.py](Tests/extract.py) copies line ranges from Source into [Slices.cs](Tests/Slices.cs) using [Adapters.template](Tests/Adapters.template). Run `python extract.py` in Tests and compare the generated file with Git to audit the excerpts. The generated file is included for builds without Python. Temporary paths, System.Text.Json, a simulated clock, test callbacks and a patient stand-in replace engine services. These checks do not run a Unity scene or modify personal saves.
+
 ## Verification
 
-**25/25 passed. The injected failure produced 24/25 and exit code 1.**
+**45/45 passed. The injected failure produced 44/45 and exit code 1.**
 
 Install the .NET 8 SDK and extract the linked game ZIP. Open PowerShell in this folder’s Tests directory. Set the first line to the actual extracted path.
 

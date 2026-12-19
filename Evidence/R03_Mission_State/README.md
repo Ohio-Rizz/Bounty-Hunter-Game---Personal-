@@ -25,8 +25,4 @@ flowchart TD
 6. [BountyManager · L688](../../Source/Bounties/BountyManager.cs#L688) — Only Active and TargetDown qualify. The game checks for a body at hand or consumes one proof item. A body left in the trunk can trigger a reminder.
 7. [BountyManager · L708](../../Source/Bounties/BountyManager.cs#L708) — The bank receives the adjusted reward. The record changes to Paid and the claim count rises. Paid fails the open-contract check on a second submission.
 
-## Reproduce on Windows
-
-In solo play, compare a locked contract with an eligible one. Accept the eligible job, defeat the target and bring the body to the police desk. Record the bank balance before and after handover. A second attempt on the same closed contract should yield no additional deposit.
-
-*The links show recovered code from the packaged build. This is a manual check with expected results. No gameplay capture or completed playtest is claimed.*
+[Code coverage by requirement](../../Star%20Requirements/DIRECTORY.md) · [Executed checks](../../Star%20Requirements/R10-Automated%20Regression%20Tests/Tests/normal.txt)

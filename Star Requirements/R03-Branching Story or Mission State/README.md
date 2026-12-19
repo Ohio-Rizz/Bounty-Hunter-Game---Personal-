@@ -29,10 +29,10 @@ flowchart TD
 
 [StoryState L33](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/Story/StoryState.cs#L33) derives PlaysDaughter from the ending. [StoryState L97](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/Story/StoryState.cs#L97) captures it and [StoryState L149](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/Story/StoryState.cs#L149) restores it.
 
-## Verification
+## Code evidence
 
-**Both ending values round-trip. Cinematics and rewards pending.**
+**Choice routing and persistence passed. Rewards traced in source.**
 
-[Executed checks](../R10-Automated%20Regression%20Tests/Tests/Program.cs#L18) set each ending, capture it, clear live state and reload. They test persistence after the choice. To exercise the choice itself, use two copies of a pre-finale save. Compare the actor, chip, balance and level immediately afterward and after Continue.
+The recovered conditional sends spare to the spared assignment and end to ended. The shipped PlaysDaughter property distinguishes them. [Round-trip tests](../R10-Automated%20Regression%20Tests/Tests/Program.cs) check both flags after reload. Cinematics, payouts and actor replacement are source traces only.
 
-[Return to the evidence map](../DIRECTORY.md)
+[Executable checks](../R10-Automated%20Regression%20Tests/Tests/Cases.cs) · [Results](../R10-Automated%20Regression%20Tests/Tests/normal.txt) · [Test boundaries](../R10-Automated%20Regression%20Tests/Tests/../README.md#test-boundaries) · [Evidence map](../DIRECTORY.md)

@@ -3,6 +3,7 @@ using Districts;
 using System.Security.Cryptography;
 using System.Text.Json;
 
+if (args.Length==2 && args[0]=="--reload") return Cases.Reload(args[1]);
 if (args.Length==2 && args[0]=="--read-snapshot") return Restart.Read(args[1]);
 var digest = Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(typeof(StoryState).Assembly.Location)));
 Console.WriteLine("Assembly-CSharp SHA256 " + digest);
@@ -50,5 +51,7 @@ foreach (var row in JsonSerializer.Deserialize<string[][]>(File.ReadAllText("opt
 }
 Restart.Run(Check);
 Extra.Run(Check);
+Cases.Run(Check);
+Scenarios.Run(Check);
 Console.WriteLine($"{checks-failures}/{checks} passed");
 return failures == 0 ? 0 : 1;

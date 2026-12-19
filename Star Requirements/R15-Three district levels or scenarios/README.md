@@ -21,7 +21,7 @@ flowchart TD
  G --> H
 ```
 
-| Scenario | Start and action | Completion and negative check |
+| Scenario | Input path | Expected behavior |
 |---|---|---|
 | Hospital consultation | Approach the doctor injured and alive. Request a checkup through [HospitalDoctor L35](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/Districts/HospitalDoctor.cs#L35). | Check health, then repeat immediately. The second response should explain the cooldown. |
 | Bounty handover | Accept an eligible job through [BountyManager L550](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/Bounties/BountyManager.cs#L550), defeat the target, then visit the police officer. | Without proof, payment fails. Deliver the body and check one deposit via [BountyManager L674](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/Bounties/BountyManager.cs#L674). |
@@ -33,14 +33,10 @@ The first two share [NpcDialog L92](https://github.com/Ohio-Rizz/Bounty-Hunter-G
 
 [ZoneDefinition L76](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/Districts/ZoneDefinition.cs#L76) defines fallback warrant districts **Subs** (level 1), **Slums** (12) and **Rich** (22). [CityZones L107](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/Districts/CityZones.cs#L107) loads authored definitions first. Confirm the actual thresholds in the build before comparing the three. Contract-specific restrictions can still apply.
 
-## Verification
+## Code evidence
 
-[Executed checks](../R10-Automated%20Regression%20Tests/Tests/Extra.cs) · [Run log](../R10-Automated%20Regression%20Tests/Tests/normal.txt)
+**Clinic, warrant and rooftop decisions tested in isolation.**
 
-The tests call the shipped assembly using managed test objects. They do not load Unity scenes or authored asset overrides.
+Clinic treatment requests 35% of maximum health. At 300 seconds a second request is blocked and at 301 it succeeds. TargetDown permits a proof check while Paid blocks a duplicate claim. [Rooftop tests](../R10-Automated%20Regression%20Tests/Tests/Cases.cs) cover both ending routes. [District tests](../R10-Automated%20Regression%20Tests/Tests/Extra.cs) use the shipped fallback definitions to check the levels below and at each threshold. These cover decision logic only, without scene traversal.
 
-**Three district thresholds tested. Three Windows walkthroughs pending.**
-
-Capture starting state, action and outcome for each row. For each warrant district, compare access one level below and exactly at its configured threshold using [CityZones L136](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/Districts/CityZones.cs#L136). Record the subject and final payout separately for each district.
-
-[Return to the evidence map](../DIRECTORY.md)
+[Executable checks](../R10-Automated%20Regression%20Tests/Tests/Scenarios.cs) · [Results](../R10-Automated%20Regression%20Tests/Tests/normal.txt) · [Test boundaries](../R10-Automated%20Regression%20Tests/Tests/../README.md#test-boundaries) · [Evidence map](../DIRECTORY.md)

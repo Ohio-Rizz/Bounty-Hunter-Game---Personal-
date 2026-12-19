@@ -31,10 +31,10 @@ classDiagram
 
 The test harness constructs a second choice about payment from [options.json](../R10-Automated%20Regression%20Tests/Tests/options.json) using the existing DialogOption constructor. Both choices use the same callback loop. The game assembly stays byte-for-byte unchanged.
 
-## Verification
+## Code evidence
 
-**Dependency map and isolated extension tested. Production revision unverified.**
+**Shared dialogue code exercised with two independent callers.**
 
-Compare [the two passing callbacks](../R10-Automated%20Regression%20Tests/Tests/normal.txt) with [the callback loop](../R10-Automated%20Regression%20Tests/Tests/Program.cs#L43). This demonstrates the extension boundary in isolation. A production change still needs a team commit showing the affected module and a before/after check in the game.
+The clinic fixture adds a time-dependent action without changing the shared panel. Compare its Visit method with the separate Collect callback in [Cases.cs](../R10-Automated%20Regression%20Tests/Tests/Cases.cs). Both call the same recovered Pick method. This change is confined to the harness. A shipped gameplay revision is unverified.
 
-[Return to the evidence map](../DIRECTORY.md)
+[Executable checks](../R10-Automated%20Regression%20Tests/Tests/Scenarios.cs) · [Results](../R10-Automated%20Regression%20Tests/Tests/normal.txt) · [Test boundaries](../R10-Automated%20Regression%20Tests/Tests/../README.md#test-boundaries) · [Evidence map](../DIRECTORY.md)

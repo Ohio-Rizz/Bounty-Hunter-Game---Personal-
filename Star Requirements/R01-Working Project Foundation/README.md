@@ -34,10 +34,10 @@ Extract **Bounty-Hunter-Windows.zip** completely. Open **games** and run **My pr
 
 [Recovered scripts](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/tree/d63c355/Source) support review. The editable Unity scenes and complete project are missing. Authorship cannot be inferred from decompiled files.
 
-## Verification
+## Code evidence
 
-**Build and code linked. Windows run and individual explanations pending.**
+**Build, recovered C# and runnable tests. Original project and authorship unverified.**
 
-Record a launch and a successful turn-in, then try the closed claim again. Compare both balances. See [R10](../R10-Automated%20Regression%20Tests/) for executed tests. Each contributor still needs to explain their own implementation and show an example they can change.
+The harness checks the SHA-256 of Assembly-CSharp.dll before running. The recovered scripts explain the shipped logic. Individual contributions and a complete editable Unity project cannot be established by these files.
 
-[Return to the evidence map](../DIRECTORY.md)
+[Executable checks](../R10-Automated%20Regression%20Tests/Tests/Program.cs) · [Results](../R10-Automated%20Regression%20Tests/Tests/normal.txt) · [Test boundaries](../R10-Automated%20Regression%20Tests/Tests/../README.md#test-boundaries) · [Evidence map](../DIRECTORY.md)

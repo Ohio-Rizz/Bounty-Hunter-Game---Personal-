@@ -23,14 +23,10 @@ flowchart TD
 
 [ItemTooltip L74](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/GameHUD/ItemTooltip.cs#L74) displays item metadata and count. [ItemContainer L168](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/GameHUD/ItemContainer.cs#L168) removes matching units from the last slot backward, clearing empty stacks. [BountyManager L695](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/Bounties/BountyManager.cs#L695) can consume one proof item at the desk when a body is unavailable.
 
-## Verification
-
-[Executed checks](../R10-Automated%20Regression%20Tests/Tests/Extra.cs) · [Run log](../R10-Automated%20Regression%20Tests/Tests/normal.txt)
-
-The tests call the shipped assembly using managed test objects. They do not load Unity scenes or authored asset overrides.
+## Code evidence
 
 **Five inventory checks passed, including overflow and empty removal.**
 
-With one matching stack two units below capacity and no empty slots, take five. Expect two stored and three on the ground. Inspect the count, retry while full, then free a slot and collect the remainder. Submit one matching proof item without a body. Retry the closed claim and check that inventory and funds stay unchanged.
+A ten-unit stack starts at eight. Adding five fills the stack and leaves three outside it. Retrying preserves the remainder. Removing twelve returns ten, frees the slot and makes the next removal return zero. The test inspects ItemStack text directly.
 
-[Return to the evidence map](../DIRECTORY.md)
+[Executable checks](../R10-Automated%20Regression%20Tests/Tests/Extra.cs) · [Results](../R10-Automated%20Regression%20Tests/Tests/normal.txt) · [Test boundaries](../R10-Automated%20Regression%20Tests/Tests/../README.md#test-boundaries) · [Evidence map](../DIRECTORY.md)

@@ -25,8 +25,4 @@ flowchart TD
 6. [SaveSystem · L265](../../Source/GameMenu/SaveSystem.cs#L265) — RestoreImmediate sends saved data back to the progression, district, contacts and story systems.
 7. [GameRuntime · L181](../../Source/GameMenu/GameRuntime.cs#L181) — The runtime restores position separately.
 
-## Reproduce on Windows
-
-Stand at a recognizable landmark and note your level. Save from Pause and wait for GAME SAVED. Move away, then reload without another save or autosave. Compare the landmark and level.
-
-*The links show recovered code from the packaged build. This is a manual check with expected results. No gameplay capture or completed playtest is claimed.*
+[Code coverage by requirement](../../Star%20Requirements/DIRECTORY.md) · [Executed checks](../../Star%20Requirements/R10-Automated%20Regression%20Tests/Tests/normal.txt)
