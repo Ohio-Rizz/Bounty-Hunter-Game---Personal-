@@ -11,4 +11,17 @@ PASS version zero rejects stale story data
 PASS duplicate and empty memories ignored
 PASS dialogue callback for Where is the desk?
 PASS dialogue callback for When do I get paid?
-12/12 passed
+PASS missing save returns no record
+PASS fresh process restores story and independent settings fields via test JSON
+PASS add and inspect
+PASS partial merge leaves three
+PASS full stack refuses retry
+PASS remove existing units only
+PASS empty removal is harmless
+PASS Subs rejects below and allows at threshold
+PASS Subs fallback clearance
+PASS Slums rejects below and allows at threshold
+PASS Slums fallback clearance
+PASS Rich rejects below and allows at threshold
+PASS Rich fallback clearance
+25/25 passed

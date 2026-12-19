@@ -2,7 +2,7 @@
 
 # Save and Restore Progress
 
-**50 possible points** · [Project contract](https://github.com/laluni5732-arch/Final-Repo/blob/bb6496c/Star%20Requirements/R02-Save%20and%20Restore%20Progress/image.webp) · [Windows build](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/releases/tag/windows-1)
+**50 possible points** · [Project contract](../Contract.md) · [Windows build](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/releases/tag/windows-1)
 
 Keep meaningful progress across sessions and handle invalid files.
 
@@ -26,7 +26,11 @@ The pause menu calls SaveGame at [PauseMenu L312](https://github.com/Ohio-Rizz/B
 
 ## Verification
 
-**In-memory restoration passed. Disk and restart checks pending.**
+[Executed checks](../R10-Automated%20Regression%20Tests/Tests/Restart.cs) · [Run log](../R10-Automated%20Regression%20Tests/Tests/normal.txt)
+
+The harness writes isolated JSON files and starts a new process. It exercises the game’s story methods and settings fields independently of Unity’s file handling.
+
+**Story data restored in a fresh test process. Windows save and invalid-file checks pending.**
 
 [R10 results](../R10-Automated%20Regression%20Tests/Tests/normal.txt) cover story snapshots. On a disposable profile, save at a landmark, close and reopen, then compare location, mission and inventory. With the game closed, back up savegame.json and test a copy containing `{"version":0}`. Continue should be unavailable. Restore the backup before playing.
 

@@ -2,7 +2,7 @@
 
 # Settings that Persist
 
-**50 possible points** · [Project contract](https://github.com/laluni5732-arch/Final-Repo/blob/bb6496c/Star%20Requirements/R04-Settings%20that%20Persist/image.webp) · [Windows build](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/releases/tag/windows-1)
+**50 possible points** · [Project contract](../Contract.md) · [Windows build](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/releases/tag/windows-1)
 
 Keep display and audio preferences separate from mission progress.
 
@@ -21,7 +21,11 @@ flowchart LR
 
 ## Verification
 
-**Code traced. Restart and invalid-value checks pending.**
+[Executed checks](../R10-Automated%20Regression%20Tests/Tests/Restart.cs) · [Run log](../R10-Automated%20Regression%20Tests/Tests/normal.txt)
+
+The harness writes isolated JSON files and starts a new process. It exercises the game’s story methods and settings fields independently of Unity’s file handling.
+
+**Settings fields round-trip in test JSON. In-game validation and restart pending.**
 
 Set master volume to 37 and field of view to 80. Close Options and restart without saving progress. Check both values. On a backed-up test profile, try 140 for volume and 30 for field of view in settings.json. Expect 100 and 50 after reload. Restore the backup.
 

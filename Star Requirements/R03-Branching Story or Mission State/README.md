@@ -2,7 +2,7 @@
 
 # Branching Story or Mission State
 
-**75 possible points** · [Project contract](https://github.com/laluni5732-arch/Final-Repo/blob/bb6496c/Star%20Requirements/R03-Branching%20Story%20or%20Mission%20State/image.webp) · [Windows build](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/releases/tag/windows-1)
+**75 possible points** · [Project contract](../Contract.md) · [Windows build](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/releases/tag/windows-1)
 
 The rooftop choice produces two different playable outcomes even though both reach the Epilogue. **Ending spoilers follow.**
 

@@ -2,7 +2,7 @@
 
 # Inventory or Structured Collection
 
-**75 possible points** · [Project contract](https://github.com/laluni5732-arch/Final-Repo/blob/bb6496c/Star%20Requirements/R05-Inventory%20or%20Structured%20Collection/image.webp) · [Windows build](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/releases/tag/windows-1)
+**75 possible points** · [Project contract](../Contract.md) · [Windows build](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/releases/tag/windows-1)
 
 Follow a pickup from the ground to a slot, inspect its contents and remove units.
 
@@ -25,7 +25,11 @@ flowchart TD
 
 ## Verification
 
-**Code traced. Capacity and removal checks pending.**
+[Executed checks](../R10-Automated%20Regression%20Tests/Tests/Extra.cs) · [Run log](../R10-Automated%20Regression%20Tests/Tests/normal.txt)
+
+The tests call the shipped assembly using managed test objects. They do not load Unity scenes or authored asset overrides.
+
+**Five inventory checks passed, including overflow and empty removal.**
 
 With one matching stack two units below capacity and no empty slots, take five. Expect two stored and three on the ground. Inspect the count, retry while full, then free a slot and collect the remainder. Submit one matching proof item without a body. Retry the closed claim and check that inventory and funds stay unchanged.
 

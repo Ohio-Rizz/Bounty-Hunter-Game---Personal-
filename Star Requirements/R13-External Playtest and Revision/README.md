@@ -2,7 +2,7 @@
 
 # External Playtest and Revision
 
-**75 possible points** · [Project contract](https://github.com/laluni5732-arch/Final-Repo/blob/bb6496c/Star%20Requirements/R13-External%20Playtest%20and%20Revision/image.webp) · [Windows build](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/releases/tag/windows-1)
+**75 possible points** · [Project contract](../Contract.md) · [Windows build](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/releases/tag/windows-1)
 
 Collect consented external feedback, connect each issue to a revision and retest the same behavior.
 
@@ -17,7 +17,7 @@ flowchart LR
  E --> F[Record result]
 ```
 
-[Original tester notes](https://github.com/laluni5732-arch/Final-Repo/blob/bb6496c/Star%20Requirements/R13-External%20Playtest%20and%20Revision/Read.md) contain two responses. The contract asks for at least three. The checks below are proposed retests.
+The original team notes included two responses. The contract asks for at least three. The checks below are proposed retests.
 
 | Observation | Retest on the original and revised builds |
 |---|---|
@@ -30,7 +30,7 @@ The existing image is the contract sheet. It does not show the elevator.
 
 ## Verification
 
-**Two responses found. Consent, third tester, fixes and retests unverified.**
+**Three testers reported. Two responses documented. Consent, revisions and retests need evidence.**
 
 Document consent for each participant, collect a third independent response and link each implemented fix to its commit. Record the before and after build IDs, steps, actual result and tester verdict. Keep unresolved reports open.
 

@@ -2,7 +2,7 @@
 
 # Modular Architecture
 
-**75 possible points** · [Project contract](https://github.com/laluni5732-arch/Final-Repo/blob/bb6496c/Star%20Requirements/R09-Modular%20Architecture/image.webp) · [Windows build](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/releases/tag/windows-1)
+**75 possible points** · [Project contract](../Contract.md) · [Windows build](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/releases/tag/windows-1)
 
 A gameplay feature can change the options it supplies while the shared dialogue panel stays the same.
 
@@ -35,6 +35,6 @@ The test harness constructs a second choice about payment from [options.json](..
 
 **Dependency map and isolated extension tested. Production revision unverified.**
 
-Compare [the two passing callbacks](../R10-Automated%20Regression%20Tests/Tests/normal.txt) with [the unchanged loop](../R10-Automated%20Regression%20Tests/Tests/Program.cs#L42). This demonstrates the extension boundary in isolation. A production change still needs a team commit showing the affected module and a before/after check in the game.
+Compare [the two passing callbacks](../R10-Automated%20Regression%20Tests/Tests/normal.txt) with [the callback loop](../R10-Automated%20Regression%20Tests/Tests/Program.cs#L43). This demonstrates the extension boundary in isolation. A production change still needs a team commit showing the affected module and a before/after check in the game.
 
 [Return to the evidence map](../DIRECTORY.md)

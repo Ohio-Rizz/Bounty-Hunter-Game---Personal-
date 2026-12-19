@@ -2,7 +2,7 @@
 
 # Reusable Dialogue or Interaction System
 
-**50 possible points** · [Project contract](https://github.com/laluni5732-arch/Final-Repo/blob/bb6496c/Star%20Requirements/R06-Reusable%20Dialogue%20or%20Interaction%20System/image.webp) · [Windows build](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/releases/tag/windows-1)
+**50 possible points** · [Project contract](../Contract.md) · [Windows build](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/releases/tag/windows-1)
 
 The doctor and police desk supply different choices to the same dialogue panel.
 

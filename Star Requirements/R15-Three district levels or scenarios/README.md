@@ -2,7 +2,7 @@
 
 # Three distinct levels or scenarios
 
-**100 possible points** · [Project contract](https://github.com/laluni5732-arch/Final-Repo/blob/bb6496c/Star%20Requirements/R15-Three%20district%20levels%20or%20scenarios/image.webp) · [Windows build](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/releases/tag/windows-1)
+**100 possible points** · [Project contract](../Contract.md) · [Windows build](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/releases/tag/windows-1)
 
 Compare three complete activities that use the same hunter and persistent state.
 
@@ -35,7 +35,11 @@ The first two share [NpcDialog L92](https://github.com/Ohio-Rizz/Bounty-Hunter-G
 
 ## Verification
 
-**Three walkthroughs mapped. End-to-end Windows checks pending.**
+[Executed checks](../R10-Automated%20Regression%20Tests/Tests/Extra.cs) · [Run log](../R10-Automated%20Regression%20Tests/Tests/normal.txt)
+
+The tests call the shipped assembly using managed test objects. They do not load Unity scenes or authored asset overrides.
+
+**Three district thresholds tested. Three Windows walkthroughs pending.**
 
 Capture starting state, action and outcome for each row. For each warrant district, compare access one level below and exactly at its configured threshold using [CityZones L136](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/Districts/CityZones.cs#L136). Record the subject and final payout separately for each district.
 
