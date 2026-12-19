@@ -1,0 +1,18 @@
+name: Refresh Bounty Hunter checksum filename
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  checksum:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          expected=$(cut -d' ' -f1 Release/SHA256SUMS)
+          actual=$(gh api "repos/$GITHUB_REPOSITORY/releases/assets/904780871" --jq .digest)
+          test "$actual" = "sha256:$expected"
+          gh release upload windows-1 Release/SHA256SUMS --clobber
