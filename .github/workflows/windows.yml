@@ -1,0 +1,23 @@
+name: Attach verified Windows build
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  attach:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: windows-package
+          path: package
+          persist-credentials: false
+      - name: Verify and upload
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cat package/part-* > Cyberpunk-City-Windows.zip
+          sha256sum -c Release/SHA256SUMS
+          gh release upload windows-1 Cyberpunk-City-Windows.zip Release/SHA256SUMS
