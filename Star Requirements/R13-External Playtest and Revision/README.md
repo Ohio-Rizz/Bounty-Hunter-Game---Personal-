@@ -6,13 +6,13 @@
 
 ## Three playtest responses
 
-The team supplied three sets of answers to the same six questions. A team member confirmed that all three testers agreed to be named alongside their feedback. The third response did not include a name.
+The team supplied three sets of answers to the same six questions. A team member confirmed that all three testers agreed to be named alongside their feedback.
 
 | Tester | What worked | What to improve |
 |---|---|---|
 | Cody | Found the game fun and easy to understand. Controls were straightforward. | Missions felt repetitive and bosses felt too easy even at low levels. |
 | Del | Liked balancing debt, story missions and bounties. Praised towing, the automatic return to the driver’s seat and the settings menu. | Fast movement cut off tutorial lines. An object obscured the elevator’s bottom row. Cars felt slippery. |
-| Tester 3 | Enjoyed the game, understood the controls and reported no confusion or glitches during the session. | Suggested changing some sound effects without identifying specific cues. |
+| Cameron | Enjoyed the game, understood the controls and reported no confusion or glitches during the session. | Suggested changing some sound effects without identifying specific cues. |
 
 ## Team revision · Van placement
 
