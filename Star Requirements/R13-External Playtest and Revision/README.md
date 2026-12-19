@@ -14,6 +14,14 @@ The team supplied three sets of answers to the same six questions. The summaries
 | B | Liked balancing debt, story missions and bounties. Praised towing, the automatic return to the driver’s seat and the settings menu. | Fast movement cut off tutorial lines. An object obscured the elevator’s bottom row. Cars felt slippery. |
 | C | Enjoyed the game, understood the controls and reported no confusion or glitches during the session. | Suggested changing some sound effects without identifying specific cues. |
 
+## Team revision · Van placement
+
+A van intersected a wall in one level. The team adjusted its X, Y and Z coordinates and reported that the van cleared the wall afterward.
+
+**Related code.** [StoryArenas.Car](../../Source/Story/StoryArenas.cs#L330-L344) accepts a three-dimensional position separately from the vehicle rotation and model. [The courier van](../../Source/Story/StoryArenas.cs#L894) illustrates a placement call. Multiple vans appear in the game, so this example does not identify the specific edit.
+
+The team reported this result separately from the three responses above. The original and revised coordinates and an external retest are unverified.
+
 ## Revision experiment · Tutorial narration
 
 [Original method](../../Source/Story/Tutorial.cs#L667-L686) · [Queue prototype](Narration/Queued.cs) · [Test program](Narration/Program.cs) · [Results](Narration/results.txt)
