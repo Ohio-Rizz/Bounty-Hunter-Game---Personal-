@@ -1,0 +1,14 @@
+Assembly-CSharp SHA256 562E81875C82B78DC39EFD24DAC932DEA52DA0747C4F0A0A3805DB145A675D0F
+PASS ended clears live state
+PASS ended restores branch
+PASS ended restores stage and collections
+PASS spared clears live state
+FAIL spared restores branch
+PASS spared restores stage and collections
+PASS negative counters clamp to zero
+PASS null ending defaults safely
+PASS version zero rejects stale story data
+PASS duplicate and empty memories ignored
+PASS dialogue callback for Where is the desk?
+PASS dialogue callback for When do I get paid?
+11/12 passed
