@@ -15,9 +15,9 @@ flowchart TD
 
 ## From player action to game state
 
-1. [PlayerInventory · L201](../../Source/GameHUD/PlayerInventory.cs#L201) — TryAdd first attempts to equip a backpack or a trinket that is not already equipped.
-2. [ItemContainer · L111](../../Source/GameHUD/ItemContainer.cs#L111) — Merge combines compatible stacks. A partial merge can leave units outstanding.
-3. [PlayerInventory · L225](../../Source/GameHUD/PlayerInventory.cs#L225) — Preferred items get a hotbar attempt. Remaining items try main storage, backpack contents and finally the hotbar.
-4. [ItemPickup · L94](../../Source/GameHUD/ItemPickup.cs#L94) — Full success removes the world object. Partial success updates its remaining count. No transfer shows Inventory full.
+1. [PlayerInventory · L136](../../Project/BountyHunter/Assets/GameHUD/Inventory/PlayerInventory.cs#L136) — TryAdd first attempts to equip a backpack or a trinket that is not already equipped.
+2. [ItemContainer · L71](../../Project/BountyHunter/Assets/GameHUD/Inventory/ItemContainer.cs#L71) — Merge combines compatible stacks. A partial merge can leave units outstanding.
+3. [PlayerInventory · L151](../../Project/BountyHunter/Assets/GameHUD/Inventory/PlayerInventory.cs#L151) — Preferred items get a hotbar attempt. Remaining items try main storage, backpack contents and finally the hotbar.
+4. [ItemPickup · L79](../../Project/BountyHunter/Assets/GameHUD/Inventory/ItemPickup.cs#L79) — Full success removes the world object. Partial success updates its remaining count. No transfer shows Inventory full.
 
 [Code coverage by requirement](../../Star%20Requirements/DIRECTORY.md) · [Executed checks](../../Star%20Requirements/R10-Automated%20Regression%20Tests/Tests/normal.txt)

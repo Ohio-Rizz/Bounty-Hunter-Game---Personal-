@@ -20,9 +20,9 @@ flowchart TD
  G -->|Yes| I[Restore state then position]
 ```
 
-The pause menu calls SaveGame at [PauseMenu L312](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/GameMenu/PauseMenu.cs#L312). [GameFlow L148](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/GameMenu/GameFlow.cs#L148) rejects saves outside gameplay. [SaveSystem L106](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/GameMenu/SaveSystem.cs#L106) writes a temporary JSON file before moving or replacing the destination. A failed write returns false.
+The pause menu calls SaveGame at [PauseMenu L257](../../Project/BountyHunter/Assets/MainMenu/Scripts/Runtime/PauseMenu.cs#L257). [GameFlow L129](../../Project/BountyHunter/Assets/MainMenu/Scripts/Runtime/GameFlow.cs#L129) rejects saves outside gameplay. [SaveSystem L126](../../Project/BountyHunter/Assets/MainMenu/Scripts/Runtime/SaveSystem.cs#L126) writes a temporary JSON file before moving or replacing the destination. A failed write returns false.
 
-[SaveSystem L56](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/GameMenu/SaveSystem.cs#L56) rejects a missing record or nonpositive version. [SaveSystem L265](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/GameMenu/SaveSystem.cs#L265) restores progression, districts, contacts and story. [GameRuntime L174](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/GameMenu/GameRuntime.cs#L174) waits a frame before restoring position, session and vehicles.
+[SaveSystem L102](../../Project/BountyHunter/Assets/MainMenu/Scripts/Runtime/SaveSystem.cs#L102) rejects a missing record or nonpositive version. [SaveSystem L252](../../Project/BountyHunter/Assets/MainMenu/Scripts/Runtime/SaveSystem.cs#L252) restores progression, districts, contacts and story. [GameRuntime L282](../../Project/BountyHunter/Assets/MainMenu/Scripts/Runtime/GameFlow.cs#L282) waits a frame before restoring position, session and vehicles.
 
 ## Code evidence
 
@@ -30,4 +30,4 @@ The pause menu calls SaveGame at [PauseMenu L312](https://github.com/Ohio-Rizz/B
 
 The test writes a spared ending at stage 9, reloads it in another process, overwrites the save and rejects malformed JSON and version zero. It uses recovered Write and Peek with a temporary path and System.Text.Json. The separate [assembly test](../R10-Automated%20Regression%20Tests/Tests/Restart.cs) calls StoryState directly.
 
-[Executable checks](../R10-Automated%20Regression%20Tests/Tests/Cases.cs) · [Results](../R10-Automated%20Regression%20Tests/Tests/normal.txt) · [Test boundaries](../R10-Automated%20Regression%20Tests/Tests/../README.md#test-boundaries) · [Evidence map](../DIRECTORY.md)
+[Executable checks](../R10-Automated%20Regression%20Tests/Tests/Cases.cs) · [Results](../R10-Automated%20Regression%20Tests/Tests/normal.txt) · [Test boundaries](../R10-Automated%20Regression%20Tests/README.md#test-boundaries) · [Evidence map](../DIRECTORY.md)

@@ -15,10 +15,10 @@ flowchart TD
 
 ## From player action to game state
 
-1. [OptionsPanel · L97](../../Source/GameMenu/OptionsPanel.cs#L97) — The options panel calls SaveIfDirty to avoid unnecessary writes.
-2. [GameSettings · L268](../../Source/GameMenu/GameSettings.cs#L268) — Save serializes the current preferences to settings.json separately from gameplay progress.
-3. [GameRuntime · L37](../../Source/GameMenu/GameRuntime.cs#L37) — Initialization loads settings.
-4. [GameSettings · L246](../../Source/GameMenu/GameSettings.cs#L246) — Load reads JSON, creates defaults if no valid settings are available and sanitizes values.
-5. [GameSettings · L436](../../Source/GameMenu/GameSettings.cs#L436) — ApplyAudio maps preferences to audio output.
+1. [OptionsPanel · L71](../../Project/BountyHunter/Assets/MainMenu/Scripts/Runtime/OptionsPanel.cs#L71) — The options panel calls SaveIfDirty to avoid unnecessary writes.
+2. [GameSettings · L285](../../Project/BountyHunter/Assets/MainMenu/Scripts/Runtime/GameSettings.cs#L285) — Save serializes the current preferences to settings.json separately from gameplay progress.
+3. [GameRuntime · L179](../../Project/BountyHunter/Assets/MainMenu/Scripts/Runtime/GameFlow.cs#L179) — Initialization loads settings.
+4. [GameSettings · L272](../../Project/BountyHunter/Assets/MainMenu/Scripts/Runtime/GameSettings.cs#L272) — Load reads JSON, creates defaults if no valid settings are available and sanitizes values.
+5. [GameSettings · L431](../../Project/BountyHunter/Assets/MainMenu/Scripts/Runtime/GameSettings.cs#L431) — ApplyAudio maps preferences to audio output.
 
 [Code coverage by requirement](../../Star%20Requirements/DIRECTORY.md) · [Executed checks](../../Star%20Requirements/R10-Automated%20Regression%20Tests/Tests/normal.txt)

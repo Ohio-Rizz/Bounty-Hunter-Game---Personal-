@@ -19,9 +19,9 @@ flowchart TD
  F -->|No| G[Keep remaining units and warn]
 ```
 
-[PlayerInventory L201](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/GameHUD/PlayerInventory.cs#L201) routes eligible equipment first. [ItemContainer L111](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/GameHUD/ItemContainer.cs#L111) transfers the smaller of free stack space and remaining count. [ItemPickup L94](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/GameHUD/ItemPickup.cs#L94) removes a fully collected pickup or preserves the remainder.
+[PlayerInventory L136](../../Project/BountyHunter/Assets/GameHUD/Inventory/PlayerInventory.cs#L136) routes eligible equipment first. [ItemContainer L71](../../Project/BountyHunter/Assets/GameHUD/Inventory/ItemContainer.cs#L71) transfers the smaller of free stack space and remaining count. [ItemPickup L79](../../Project/BountyHunter/Assets/GameHUD/Inventory/ItemPickup.cs#L79) removes a fully collected pickup or preserves the remainder.
 
-[ItemTooltip L74](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/GameHUD/ItemTooltip.cs#L74) displays item metadata and count. [ItemContainer L168](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/GameHUD/ItemContainer.cs#L168) removes matching units from the last slot backward, clearing empty stacks. [BountyManager L695](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/Bounties/BountyManager.cs#L695) can consume one proof item at the desk when a body is unavailable.
+[ItemTooltip L67](../../Project/BountyHunter/Assets/GameHUD/Inventory/UI/ItemTooltip.cs#L67) displays item metadata and count. [ItemContainer L102](../../Project/BountyHunter/Assets/GameHUD/Inventory/ItemContainer.cs#L102) removes matching units from the last slot backward, clearing empty stacks. [BountyManager L460](../../Project/BountyHunter/Assets/Bounties/Scripts/Runtime/BountyManager.cs#L460) can consume one proof item at the desk when a body is unavailable.
 
 ## Code evidence
 
@@ -29,4 +29,4 @@ flowchart TD
 
 A ten-unit stack starts at eight. Adding five fills the stack and leaves three outside it. Retrying preserves the remainder. Removing twelve returns ten, frees the slot and makes the next removal return zero. The test inspects ItemStack text directly.
 
-[Executable checks](../R10-Automated%20Regression%20Tests/Tests/Extra.cs) · [Results](../R10-Automated%20Regression%20Tests/Tests/normal.txt) · [Test boundaries](../R10-Automated%20Regression%20Tests/Tests/../README.md#test-boundaries) · [Evidence map](../DIRECTORY.md)
+[Executable checks](../R10-Automated%20Regression%20Tests/Tests/Extra.cs) · [Results](../R10-Automated%20Regression%20Tests/Tests/normal.txt) · [Test boundaries](../R10-Automated%20Regression%20Tests/README.md#test-boundaries) · [Evidence map](../DIRECTORY.md)

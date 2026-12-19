@@ -20,14 +20,14 @@ flowchart TD
  G --> H[Save and reload ending]
 ```
 
-[StoryFinale L31](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/Story/StoryFinale.cs#L31) routes the choice. The paths differ in both identity and progression.
+[StoryFinale L37](../../Project/BountyHunter/Assets/Story/Scripts/Missions/StoryFinale.cs#L37) routes the choice. The paths differ in both identity and progression.
 
 | Path | State change | Player-facing outcome |
 |---|---|---|
-| [StoryFinale L57](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/Story/StoryFinale.cs#L57) End | Sets `ended`, awards 4,000 XP and deposits 25,000 if an account exists. | The hunter receives the “her” chip and THE STORY GOES ON message. |
-| [StoryFinale L79](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/Story/StoryFinale.cs#L79) Spare | Sets `spared`, remembers the previous character and resets the level to 1, XP and skill points to 0. | Switches to the daughter if the actor and definition exist. Missing assets leave the father active despite the saved flag. |
+| [StoryFinale L55](../../Project/BountyHunter/Assets/Story/Scripts/Missions/StoryFinale.cs#L55) End | Sets `ended`, awards 4,000 XP and deposits 25,000 if an account exists. | The hunter receives the “her” chip and THE STORY GOES ON message. |
+| [StoryFinale L70](../../Project/BountyHunter/Assets/Story/Scripts/Missions/StoryFinale.cs#L70) Spare | Sets `spared`, remembers the previous character and resets the level to 1, XP and skill points to 0. | Switches to the daughter if the actor and definition exist. Missing assets leave the father active despite the saved flag. |
 
-[StoryState L33](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/Story/StoryState.cs#L33) derives PlaysDaughter from the ending. [StoryState L97](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/Story/StoryState.cs#L97) captures it and [StoryState L149](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/Story/StoryState.cs#L149) restores it.
+[StoryState L59](../../Project/BountyHunter/Assets/Story/Scripts/StoryState.cs#L59) derives PlaysDaughter from the ending. [StoryState L131](../../Project/BountyHunter/Assets/Story/Scripts/StoryState.cs#L131) captures it and [StoryState L173](../../Project/BountyHunter/Assets/Story/Scripts/StoryState.cs#L173) restores it.
 
 ## Code evidence
 
@@ -35,4 +35,4 @@ flowchart TD
 
 The recovered conditional sends spare to the spared assignment and end to ended. The shipped PlaysDaughter property distinguishes them. [Round-trip tests](../R10-Automated%20Regression%20Tests/Tests/Program.cs) check both flags after reload. Cinematics, payouts and actor replacement are source traces only.
 
-[Executable checks](../R10-Automated%20Regression%20Tests/Tests/Cases.cs) · [Results](../R10-Automated%20Regression%20Tests/Tests/normal.txt) · [Test boundaries](../R10-Automated%20Regression%20Tests/Tests/../README.md#test-boundaries) · [Evidence map](../DIRECTORY.md)
+[Executable checks](../R10-Automated%20Regression%20Tests/Tests/Cases.cs) · [Results](../R10-Automated%20Regression%20Tests/Tests/normal.txt) · [Test boundaries](../R10-Automated%20Regression%20Tests/README.md#test-boundaries) · [Evidence map](../DIRECTORY.md)

@@ -17,7 +17,7 @@ flowchart LR
  E --> F[Apply preferences]
 ```
 
-[OptionsPanel L97](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/GameMenu/OptionsPanel.cs#L97) requests SaveIfDirty. [GameSettings L290](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/GameMenu/GameSettings.cs#L290) only writes changed preferences. [GameSettings L246](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/GameMenu/GameSettings.cs#L246) loads settings.json or creates defaults on a failed read. [GameSettings L298](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/GameMenu/GameSettings.cs#L298) clamps field of view to 50–120 and master volume to 0–100. [GameSettings L436](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/GameMenu/GameSettings.cs#L436) divides master volume by 100 unless focus muting applies.
+[OptionsPanel L71](../../Project/BountyHunter/Assets/MainMenu/Scripts/Runtime/OptionsPanel.cs#L71) requests SaveIfDirty. [GameSettings L298](../../Project/BountyHunter/Assets/MainMenu/Scripts/Runtime/GameSettings.cs#L298) only writes changed preferences. [GameSettings L272](../../Project/BountyHunter/Assets/MainMenu/Scripts/Runtime/GameSettings.cs#L272) loads settings.json or creates defaults on a failed read. [GameSettings L303](../../Project/BountyHunter/Assets/MainMenu/Scripts/Runtime/GameSettings.cs#L303) clamps field of view to 50–120 and master volume to 0–100. [GameSettings L431](../../Project/BountyHunter/Assets/MainMenu/Scripts/Runtime/GameSettings.cs#L431) divides master volume by 100 unless focus muting applies.
 
 ## Code evidence
 
@@ -25,4 +25,4 @@ flowchart LR
 
 The test reloads volume 37 and field of view 80 in a fresh process. Corrupting progress leaves preferences intact. Volume 140 clamps to 100 and field of view 30 to 50. Malformed settings trigger defaults. The fixture uses the recovered audio and field-of-view clamp lines, without the Unity graphics subsystem.
 
-[Executable checks](../R10-Automated%20Regression%20Tests/Tests/Cases.cs) · [Results](../R10-Automated%20Regression%20Tests/Tests/normal.txt) · [Test boundaries](../R10-Automated%20Regression%20Tests/Tests/../README.md#test-boundaries) · [Evidence map](../DIRECTORY.md)
+[Executable checks](../R10-Automated%20Regression%20Tests/Tests/Cases.cs) · [Results](../R10-Automated%20Regression%20Tests/Tests/normal.txt) · [Test boundaries](../R10-Automated%20Regression%20Tests/README.md#test-boundaries) · [Evidence map](../DIRECTORY.md)

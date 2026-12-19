@@ -18,7 +18,7 @@ The team supplied three sets of answers to the same six questions. A team member
 
 A van intersected a wall in one level. The team adjusted its X, Y and Z coordinates and reported that the van cleared the wall afterward.
 
-**Related code.** [StoryArenas.Car](../../Source/Story/StoryArenas.cs#L330-L344) accepts a three-dimensional position separately from the vehicle rotation and model. [The courier van](../../Source/Story/StoryArenas.cs#L894) illustrates a placement call. Multiple vans appear in the game, so this example does not identify the specific edit.
+**Related code.** [StoryArenas.Car](../../Project/BountyHunter/Assets/Story/Scripts/Missions/StoryArenas.Kit.cs#L235) accepts a three-dimensional position separately from the vehicle rotation and model. [The courier van](../../Project/BountyHunter/Assets/Story/Scripts/Missions/StoryArenas.Places.cs#L296) illustrates a placement call. Multiple vans appear in the game, so this example does not identify the specific edit.
 
 The team reported this result separately from the three responses above. The exact coordinates before and after the change are unavailable.
 
@@ -26,7 +26,7 @@ The team reported this result separately from the three responses above. The exa
 
 ## Revision experiment · Tutorial narration
 
-[Original method](../../Source/Story/Tutorial.cs#L667-L686) · [Queue prototype](Narration/Queued.cs) · [Test program](Narration/Program.cs) · [Results](Narration/results.txt)
+[Unity method](../../Project/BountyHunter/Assets/Story/Scripts/Tutorial.cs#L371) · [Queue prototype](Narration/Queued.cs) · [Test program](Narration/Program.cs) · [Results](Narration/results.txt)
 
 Del could advance faster than the narrator. When a new prompt arrives, the recovered Narrate method calls Stop on unfinished speech before starting the next line. The test reproduces that behavior with a simulated audio player.
 
@@ -37,16 +37,16 @@ Del could advance faster than the narrator. When a new prompt arrives, the recov
 | Each simulated line completes | All three start in order with zero interruptions |
 | Player skips with Drive waiting | Current line stops and Drive never starts |
 
-Run `dotnet run` from the Narration folder with .NET 8. These four checks are separate from the R10 suite. The prototype leaves the Windows release unchanged. In a Unity integration, advance the queue only on [active frames](../../Source/Story/Tutorial.cs#L752-L765) and clear it on [skip](../../Source/Story/Tutorial.cs#L868-L880). A player retest should check whether delayed instructions still arrive in time to be useful.
+Run `dotnet run` from the Narration folder with .NET 8. These four checks are separate from the R10 suite. The prototype leaves the Windows release unchanged. In a Unity integration, advance the queue only on [active frames](../../Project/BountyHunter/Assets/Story/Scripts/Tutorial.cs#L419) and clear it on [skip](../../Project/BountyHunter/Assets/Story/Scripts/Tutorial.cs#L507). A player retest should check whether delayed instructions still arrive in time to be useful.
 
 ## Other code review targets
 
 | Feedback | Relevant code | Open question |
 |---|---|---|
-| Mission variety and difficulty | [Mission list](../../Source/Story/StoryMissionList.cs#L35) and [boss health](../../Source/Bounties/CombatCurve.cs#L35) | Which objectives repeat and how quickly do low-level hunters win? |
-| Elevator visibility | [Button and stop mapping](../../Source/CyberpunkCity/CityElevatorButton.cs#L19) | Which scene object blocks the lowest row? |
-| Slippery handling | [Tire grip](../../Source/CyberpunkCity/CityCarPhysics.cs#L546) | Does the same turn feel more controllable after tuning? |
-| Sound effects | [HUD playback](../../Source/GameHUD/HUDAudio.cs#L175) | Which specific sound should change? HUD audio is one possible starting point. |
+| Mission variety and difficulty | [Mission list](../../Project/BountyHunter/Assets/Story/Scripts/Missions/StoryMissionList.cs#L23) and [boss health](../../Project/BountyHunter/Assets/Bounties/Scripts/Data/CombatCurve.cs#L35) | Which objectives repeat and how quickly do low-level hunters win? |
+| Elevator visibility | [Button and stop mapping](../../Project/BountyHunter/Assets/CyberpunkCity/Scripts/Runtime/CityElevatorButton.cs#L17) | Which scene object blocks the lowest row? |
+| Slippery handling | [Tire grip](../../Project/BountyHunter/Assets/CyberpunkCity/Scripts/Runtime/CityCarPhysics.cs#L388) | Does the same turn feel more controllable after tuning? |
+| Sound effects | [HUD playback](../../Project/BountyHunter/Assets/GameHUD/Core/HUDAudio.cs#L17) | Which specific sound should change? HUD audio is one possible starting point. |
 
 **Evidence limits.** The responses document feedback. The reported retest covers the van placement only. The narration queue remains a prototype.
 

@@ -2,7 +2,11 @@
 
 Choose a hunter in Helix City, take HSC contracts and deliver wanted targets to the police desk. Bank the reward and spend skill points as you level up.
 
-**[Windows release](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/releases/latest)** · **[Star requirements](Star%20Requirements/DIRECTORY.md)** · [Gameplay guides](Evidence/DIRECTORY.md) · [Recovered C#](Source/) · [Build details](Project/)
+**[Windows release](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/releases/tag/windows-1)** · **[Star requirements](Star%20Requirements/DIRECTORY.md)** · [Gameplay guides](Evidence/DIRECTORY.md) · [Original C#](Project/BountyHunter/Assets/) · [Build details](Project/)
+
+## Open the Unity project
+
+**[Download Bounty-Hunter-Unity.zip](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/releases/tag/unity-13)** and extract it. In Unity Hub, add the **BountyHunter** folder with Unity **6000.6.4f1**. [Editor setup and version notes](Project/)
 
 ## Start playing
 
@@ -14,7 +18,7 @@ Select a requirement to see the game logic, linked C# and test coverage. The [te
 
 | ID | Requirement | Possible points | Evidence status |
 |---|---|---:|---|
-| [R01](Star%20Requirements/R01-Working%20Project%20Foundation/README.md) | Working Project Foundation | 150 | Build, recovered C# and runnable tests. Original project and authorship unverified. |
+| [R01](Star%20Requirements/R01-Working%20Project%20Foundation/README.md) | Working Project Foundation | 150 | Original Unity source, Windows build, run guide and tests. Individual explanations remain separate. |
 | [R02](Star%20Requirements/R02-Save%20and%20Restore%20Progress/README.md) | Save and Restore Progress | 50 | Fresh-process restore, overwrite and invalid-file checks passed with adapters. |
 | [R03](Star%20Requirements/R03-Branching%20Story%20or%20Mission%20State/README.md) | Branching Story or Mission State | 75 | Choice routing and persistence passed. Rewards traced in source. |
 | [R04](Star%20Requirements/R04-Settings%20that%20Persist/README.md) | Settings that Persist | 50 | Preference persistence, validation and default recovery passed with adapters. |
@@ -29,4 +33,4 @@ Select a requirement to see the game logic, linked C# and test coverage. The [te
 
 [Accept a bounty](Evidence/R03_Mission_State/) → [manage inventory](Evidence/R05_Inventory_Or_Structured_Collection/) → [upgrade your hunter](Evidence/A01_Hunter_Progression/) → [save and resume](Evidence/R02_Save_And_Restore_Progress/).
 
-The Windows ZIP contains the playable build. GitHub's automatic source archives contain the documentation and recovered scripts. See [release notes](Release/).
+Use the named ZIP on each release. GitHub’s automatic source archives omit large Unity assets. The Windows player uses co-op protocol 12 and the editable project uses 13. Both players must use matching builds. See [release notes](Release/).

@@ -17,12 +17,12 @@ flowchart TD
 
 ## From player action to game state
 
-1. [PauseMenu · L312](../../Source/GameMenu/PauseMenu.cs#L312) — SaveGame flashes GAME SAVED on success and plays a denial sound on failure.
-2. [GameFlow · L148](../../Source/GameMenu/GameFlow.cs#L148) — Save rejects calls outside gameplay. It captures the player, adds play time and publishes the Saved event only after a successful write.
-3. [SaveSystem · L213](../../Source/GameMenu/SaveSystem.cs#L213) — The snapshot includes progression, cars, districts, contacts and story.
-4. [SaveSystem · L106](../../Source/GameMenu/SaveSystem.cs#L106) — Write stages JSON in a temporary file before replacing the save.
-5. [GameRuntime · L140](../../Source/GameMenu/GameRuntime.cs#L140) — The runtime calls RestoreImmediate after loading.
-6. [SaveSystem · L265](../../Source/GameMenu/SaveSystem.cs#L265) — RestoreImmediate sends saved data back to the progression, district, contacts and story systems.
-7. [GameRuntime · L181](../../Source/GameMenu/GameRuntime.cs#L181) — The runtime restores position separately.
+1. [PauseMenu · L257](../../Project/BountyHunter/Assets/MainMenu/Scripts/Runtime/PauseMenu.cs#L257) — SaveGame flashes GAME SAVED on success and plays a denial sound on failure.
+2. [GameFlow · L129](../../Project/BountyHunter/Assets/MainMenu/Scripts/Runtime/GameFlow.cs#L129) — Save rejects calls outside gameplay. It captures the player, adds play time and publishes the Saved event only after a successful write.
+3. [SaveSystem · L218](../../Project/BountyHunter/Assets/MainMenu/Scripts/Runtime/SaveSystem.cs#L218) — The snapshot includes progression, cars, districts, contacts and story.
+4. [SaveSystem · L126](../../Project/BountyHunter/Assets/MainMenu/Scripts/Runtime/SaveSystem.cs#L126) — Write stages JSON in a temporary file before replacing the save.
+5. [GameRuntime · L257](../../Project/BountyHunter/Assets/MainMenu/Scripts/Runtime/GameFlow.cs#L257) — The runtime calls RestoreImmediate after loading.
+6. [SaveSystem · L252](../../Project/BountyHunter/Assets/MainMenu/Scripts/Runtime/SaveSystem.cs#L252) — RestoreImmediate sends saved data back to the progression, district, contacts and story systems.
+7. [GameRuntime · L289](../../Project/BountyHunter/Assets/MainMenu/Scripts/Runtime/GameFlow.cs#L289) — The runtime restores position separately.
 
 [Code coverage by requirement](../../Star%20Requirements/DIRECTORY.md) · [Executed checks](../../Star%20Requirements/R10-Automated%20Regression%20Tests/Tests/normal.txt)

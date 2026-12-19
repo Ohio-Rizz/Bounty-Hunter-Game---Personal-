@@ -27,17 +27,19 @@ Extract **Bounty-Hunter-Windows.zip** completely. Open **games** and run **My pr
 
 | Player action | Game logic | Expected result |
 |---|---|---|
-| Open the menu | [MainMenuController L166](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/GameMenu/MainMenuController.cs#L166) checks the save header. | Continue is disabled without a valid record. |
-| Start or resume | [GameFlow L97](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/GameMenu/GameFlow.cs#L97) sets the launch mode and loads the scene. | A new hunter starts fresh or the saved session loads. |
-| Take a warrant | [BountyManager L550](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/Bounties/BountyManager.cs#L550) checks account, contract state, district and level. | A locked job gives a reason. An eligible job becomes active. |
-| Return proof | [BountyManager L674](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/blob/d63c3554f05b1d44c9647633f69061de3ba4fb23/Source/Bounties/BountyManager.cs#L674) requires a station, an open job and a body at hand or a matching proof item. | A successful deposit changes the job to Paid. A second submission fails the open-job check. |
+| Open the menu | [MainMenuController L146](../../Project/BountyHunter/Assets/MainMenu/Scripts/Runtime/MainMenuController.cs#L146) checks the save header. | Continue is disabled without a valid record. |
+| Start or resume | [GameFlow L84](../../Project/BountyHunter/Assets/MainMenu/Scripts/Runtime/GameFlow.cs#L84) sets the launch mode and loads the scene. | A new hunter starts fresh or the saved session loads. |
+| Take a warrant | [BountyManager L352](../../Project/BountyHunter/Assets/Bounties/Scripts/Runtime/BountyManager.cs#L352) checks account, contract state, district and level. | A locked job gives a reason. An eligible job becomes active. |
+| Return proof | [BountyManager L443](../../Project/BountyHunter/Assets/Bounties/Scripts/Runtime/BountyManager.cs#L443) requires a station, an open job and a body at hand or a matching proof item. | A successful deposit changes the job to Paid. A second submission fails the open-job check. |
 
-[Recovered scripts](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/tree/d63c355/Source) support review. The editable Unity scenes and complete project are missing. Authorship cannot be inferred from decompiled files.
+[Full editable Unity project](https://github.com/Ohio-Rizz/Bounty-Hunter-Game---Personal-/releases/tag/unity-13) · [Original C#](../../Project/BountyHunter/Assets/) · [Editor setup](../../Project/)
+
+The project uses co-op protocol 13. The separately published Windows player uses protocol 12. Use the same build on each computer for co-op.
 
 ## Code evidence
 
-**Build, recovered C# and runnable tests. Original project and authorship unverified.**
+**Original Unity source, Windows build, run guide and tests. Individual explanations remain separate.**
 
-The harness checks the SHA-256 of Assembly-CSharp.dll before running. The recovered scripts explain the shipped logic. Individual contributions and a complete editable Unity project cannot be established by these files.
+The Windows test harness checks the assembly hash before running. The original project includes 333 runtime scripts and 27 Editor scripts. The team reported a full playthrough. Individual contributions require each author’s own explanation.
 
-[Executable checks](../R10-Automated%20Regression%20Tests/Tests/Program.cs) · [Results](../R10-Automated%20Regression%20Tests/Tests/normal.txt) · [Test boundaries](../R10-Automated%20Regression%20Tests/Tests/../README.md#test-boundaries) · [Evidence map](../DIRECTORY.md)
+[Executable checks](../R10-Automated%20Regression%20Tests/Tests/Program.cs) · [Results](../R10-Automated%20Regression%20Tests/Tests/normal.txt) · [Test boundaries](../R10-Automated%20Regression%20Tests/README.md#test-boundaries) · [Evidence map](../DIRECTORY.md)

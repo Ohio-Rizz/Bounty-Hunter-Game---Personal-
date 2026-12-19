@@ -6,7 +6,7 @@ Each row opens the logic diagram, code references and test coverage for one requ
 
 | ID | Requirement | Possible points | Evidence status |
 |---|---|---:|---|
-| [R01](./R01-Working%20Project%20Foundation/README.md) | Working Project Foundation | 150 | Build, recovered C# and runnable tests. Original project and authorship unverified. |
+| [R01](./R01-Working%20Project%20Foundation/README.md) | Working Project Foundation | 150 | Original Unity source, Windows build, run guide and tests. Individual explanations remain separate. |
 | [R02](./R02-Save%20and%20Restore%20Progress/README.md) | Save and Restore Progress | 50 | Fresh-process restore, overwrite and invalid-file checks passed with adapters. |
 | [R03](./R03-Branching%20Story%20or%20Mission%20State/README.md) | Branching Story or Mission State | 75 | Choice routing and persistence passed. Rewards traced in source. |
 | [R04](./R04-Settings%20that%20Persist/README.md) | Settings that Persist | 50 | Preference persistence, validation and default recovery passed with adapters. |
