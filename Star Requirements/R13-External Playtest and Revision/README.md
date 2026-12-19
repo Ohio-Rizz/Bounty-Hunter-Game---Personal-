@@ -20,7 +20,9 @@ A van intersected a wall in one level. The team adjusted its X, Y and Z coordina
 
 **Related code.** [StoryArenas.Car](../../Source/Story/StoryArenas.cs#L330-L344) accepts a three-dimensional position separately from the vehicle rotation and model. [The courier van](../../Source/Story/StoryArenas.cs#L894) illustrates a placement call. Multiple vans appear in the game, so this example does not identify the specific edit.
 
-The team reported this result separately from the three responses above. The original and revised coordinates and an external retest are unverified.
+The team reported this result separately from the three responses above. The exact coordinates before and after the change are unavailable.
+
+**Retest result — passed.** A team member reported that both they and an external tester saw the corrected placement in the level. The van no longer intersected the wall.
 
 ## Revision experiment · Tutorial narration
 
@@ -46,6 +48,6 @@ Run `dotnet run` from the Narration folder with .NET 8. These four checks are se
 | Slippery handling | [Tire grip](../../Source/CyberpunkCity/CityCarPhysics.cs#L546) | Does the same turn feel more controllable after tuning? |
 | Sound effects | [HUD playback](../../Source/GameHUD/HUDAudio.cs#L175) | Which specific sound should change? HUD audio is one possible starting point. |
 
-**Evidence limits.** The responses document feedback. Consent records, a deployed revision and external retest results have not been verified.
+**Evidence limits.** The responses document feedback. The reported retest covers the van placement only. The narration queue remains a prototype. Tester consent records are unavailable.
 
 [Return to the evidence map](../DIRECTORY.md)

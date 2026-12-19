@@ -14,5 +14,5 @@ Each row opens the logic diagram, code references and test coverage for one requ
 | [R06](./R06-Reusable%20Dialogue%20or%20Interaction%20System/README.md) | Reusable Dialogue or Interaction System | 50 | Option callbacks, denial and close guards passed. |
 | [R09](./R09-Modular%20Architecture/README.md) | Modular Architecture | 75 | Shared dialogue code exercised with two independent callers. |
 | [R10](./R10-Automated%20Regression%20Tests/README.md) | Automated Regression Tests | 75 | 45/45 passed. The injected run detected one deliberately lost ending. |
-| [R13](./R13-External%20Playtest%20and%20Revision/README.md) | External Playtest and Revision | 75 | Three responses, a team-reported van fix and four passing narration prototype checks. Consent and player retest unverified. |
+| [R13](./R13-External%20Playtest%20and%20Revision/README.md) | External Playtest and Revision | 75 | Three responses. A team member and a tester confirmed the van fix. Consent remains undocumented. |
 | [R15](./R15-Three%20district%20levels%20or%20scenarios/README.md) | Three distinct levels or scenarios | 100 | Clinic, warrant and rooftop decisions tested in isolation. |
