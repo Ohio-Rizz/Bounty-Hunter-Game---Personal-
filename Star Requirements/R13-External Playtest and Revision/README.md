@@ -6,13 +6,13 @@
 
 ## Three playtest responses
 
-The team supplied three sets of answers to the same six questions. The summaries below omit names and chat identifiers.
+The team supplied three sets of answers to the same six questions. A team member confirmed that all three testers agreed to be named alongside their feedback. The third response did not include a name.
 
 | Tester | What worked | What to improve |
 |---|---|---|
-| A | Found the game fun and easy to understand. Controls were straightforward. | Missions felt repetitive and bosses felt too easy even at low levels. |
-| B | Liked balancing debt, story missions and bounties. Praised towing, the automatic return to the driver’s seat and the settings menu. | Fast movement cut off tutorial lines. An object obscured the elevator’s bottom row. Cars felt slippery. |
-| C | Enjoyed the game, understood the controls and reported no confusion or glitches during the session. | Suggested changing some sound effects without identifying specific cues. |
+| Cody | Found the game fun and easy to understand. Controls were straightforward. | Missions felt repetitive and bosses felt too easy even at low levels. |
+| Del | Liked balancing debt, story missions and bounties. Praised towing, the automatic return to the driver’s seat and the settings menu. | Fast movement cut off tutorial lines. An object obscured the elevator’s bottom row. Cars felt slippery. |
+| Tester 3 | Enjoyed the game, understood the controls and reported no confusion or glitches during the session. | Suggested changing some sound effects without identifying specific cues. |
 
 ## Team revision · Van placement
 
@@ -28,7 +28,7 @@ The team reported this result separately from the three responses above. The exa
 
 [Original method](../../Source/Story/Tutorial.cs#L667-L686) · [Queue prototype](Narration/Queued.cs) · [Test program](Narration/Program.cs) · [Results](Narration/results.txt)
 
-Tester B could advance faster than the narrator. When a new prompt arrives, the recovered Narrate method calls Stop on unfinished speech before starting the next line. The test reproduces that behavior with a simulated audio player.
+Del could advance faster than the narrator. When a new prompt arrives, the recovered Narrate method calls Stop on unfinished speech before starting the next line. The test reproduces that behavior with a simulated audio player.
 
 | Case | Result |
 |---|---|
@@ -48,6 +48,6 @@ Run `dotnet run` from the Narration folder with .NET 8. These four checks are se
 | Slippery handling | [Tire grip](../../Source/CyberpunkCity/CityCarPhysics.cs#L546) | Does the same turn feel more controllable after tuning? |
 | Sound effects | [HUD playback](../../Source/GameHUD/HUDAudio.cs#L175) | Which specific sound should change? HUD audio is one possible starting point. |
 
-**Evidence limits.** The responses document feedback. The reported retest covers the van placement only. The narration queue remains a prototype. Tester consent records are unavailable.
+**Evidence limits.** The responses document feedback. The reported retest covers the van placement only. The narration queue remains a prototype.
 
 [Return to the evidence map](../DIRECTORY.md)
